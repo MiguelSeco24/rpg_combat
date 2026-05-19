@@ -1,0 +1,4 @@
+warrior Arthur 100 100 25
+mage Merlin 60 60 100 100 50
+warrior Morgana 80 80 30
+mage Zara 120 100 100 100 50

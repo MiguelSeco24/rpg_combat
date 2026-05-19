@@ -1,0 +1,13 @@
+# Build artifacts
+rpg_combat
+build/
+
+# Object files
+*.o
+*.d
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
